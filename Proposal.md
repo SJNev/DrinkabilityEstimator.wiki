@@ -1,1 +1,5 @@
-.
+Many people need a nice hot cup of coffee to start the day, but a fresh-brewed cup isn't always safe to drink. According to a study published by the National Institutes of Health, hot beverages are often served at temperatures between 160 and 185 degrees Fahrenheit, temperatures which can cause mild burns and scalding after even brief exposure. The study arrived at an optimal drinking temperature of 136 degrees Fahrenheit--the temperature at which a cup of coffee is hot enough to enjoy but cool enough to go down smoothly.
+
+Few people want to stick a thermometer in their coffee and watch it drop to the appropriate temperature. Instead, I am proposing a device that will measure the temperature of a hot beverage, measure the temperature of the surrounding air, and display an estimate of the amount of time until the liquid is in the optimal temperature range. 
+
+This device will require two independent temperature sensors--one for the coffee and one for the air--that will interface with a microcontroller, specifically an Arduino Uno. The Arduino will read the temperature data in real-time and make calculations using Newton's Law of Heating and Cooling. These calculations will be displayed on an LCD screen to provide the user with an estimate of how long they should wait to drink their coffee, based on temperature recommendations from the literature.
