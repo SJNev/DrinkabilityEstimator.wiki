@@ -1,3 +1,8 @@
 **Introduction**
 
 Coffee is an essential part--and a major problem--of my morning routine. If I pour it early and try to do other things while it cools, I risk letting it cool to the point where it is no longer enjoyable to drink. If I pour my coffee once I finish the rest of my routine, I rarely have enough time to let it cool before drinking it, and frequently burn my tongue. According to a study funded by the National Institutes for Health, the optimal drinking temperature for hot beverages is 136 degrees Fahrenheit. Unfortunately, they are usually served at temperatures above 160 degrees, at which point they are liable to cause scalding or burning. Without sticking a thermometer into the coffee mug, how is one to know whether a seemingly-innocent cup of coffee will cause regrets about sipping it? Furthermore, how long must one wait until it hits the temperature sweet spot?  With the help of my ECE387 midterm project, I have found a solution to these conundrums: the Drinkability Estimator. It utilizes two TMP36 temperature sensors and an Arduion Uno to compare the temperature of a hot beverage with the temperature of the air and print an estimate of the wait time until the coffee is in its optimal drinking range to an LCD Screen. The estimate is calculated using Newton's Law of Cooling, which is explained in [this brief YouTube video.](https://www.youtube.com/watch?v=QT9z4JNzHyY)
+
+**Schematic**
+
+![](https://www.arduino.cc/en/uploads/Tutorial/LCD_Base_bb_Fritz.png)
+[Source](https://www.arduino.cc/en/Tutorial/HelloWorld)
