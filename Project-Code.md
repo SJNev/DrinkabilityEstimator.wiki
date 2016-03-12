@@ -78,9 +78,9 @@ Below is the code for the Drinkability Estimator. It starts with a simple temper
   `delay(1000);`  
 `}`  
   
-`float newton(float T0, float airTemp) {  
-  `const int TcalAnalog = analogRead(tempPinDrink); `  
-  `int calTime = 20;    //20 seconds for calibration`  
+`float newton(float T0, float airTemp) {`  
+  `const int TcalAnalog = analogRead(tempPinDrink);`  
+  `int calTime = 20;    //20 seconds for calibration`   
   `float TcalVoltage = TcalAnalog * aref_voltage;`  
   `TcalVoltage /= 1024.0;`  
   `float TcalC = (TcalVoltage - .5) * 100;`  
